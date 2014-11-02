@@ -9,14 +9,19 @@ We forgive them, however, since they got a lot of things right :wink:.
 Subsequent additions to the java.util package helped address some of these issues, but the designers were somewhat constrained by the original mistakes to maintain backward compatibility.
 
 ## Table of Contents
- * [Bag](#Bag)
- * [Set](#Set)
- * [List](#List)
- * [Dictionary](#Dictionary)
- * [Map](#Map)
- * [Stack](#Stack)
- * [Queue](#Queue)
+ * [Release Notes](#release-notes)
+ * [Bag](#bag)
+ * [Set](#set)
+ * [List](#list)
+ * [Dictionary](#dictionary)
+ * [Map](#map)
+ * [Stack](#stack)
+ * [Queue](#queue)
 
+## Release Notes
+ * [Release 3.1 (November 2014)](https://github.com/craterdog/java-collection-framework/wiki/Release-Notes#release-31-november-2014)
+ * [Release 3.0 (October 2014)](https://github.com/craterdog/java-collection-framework/wiki/Release-Notes#release-30-october-2014)
+ 
 ## Bag
 TBD
 
