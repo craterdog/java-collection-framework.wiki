@@ -1,4 +1,4 @@
-## Release 3.1 (November 2014)
+## Release 3.3 (November 2014)
  * TBD
 
 ## Release 3.0 (October 2014)
