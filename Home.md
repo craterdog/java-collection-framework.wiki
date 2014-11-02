@@ -19,7 +19,7 @@ Subsequent additions to the java.util package helped address some of these issue
  * [Queue](#queue)
 
 ## Release Notes
- * [Release 3.1 (November 2014)](https://github.com/craterdog/java-collection-framework/wiki/Release-Notes#release-31-november-2014)
+ * [Release 3.3 (November 2014)](https://github.com/craterdog/java-collection-framework/wiki/Release-Notes#release-33-november-2014)
  * [Release 3.0 (October 2014)](https://github.com/craterdog/java-collection-framework/wiki/Release-Notes#release-30-october-2014)
  * [earlier releases...](https://github.com/craterdog/java-collection-framework/wiki/Release-Notes)
  
