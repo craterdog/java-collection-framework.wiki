@@ -1,6 +1,6 @@
 ![Java Collection Framework](https://github.com/craterdog/java-collection-framework/blob/master/docs/images/MarbleBag.jpg)
 
-## Java Collection Framework
+## The Java Collection Framework
 The Java language development team that created the original `java.util` collection classes was fairly new to object oriented design and collection frameworks and therefore made some common mistakes:
  * using implementation inheritance instead of delegation (a `Stack` is **not** a `Vector`!)
  * exposing underlying implementations (e.g. hashtable, linked list, and tree)
