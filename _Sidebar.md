@@ -1,10 +1,10 @@
  * [Home](https://github.com/craterdog/java-collection-framework/wiki)
 
- * Getting Started
-   * Maven Dependencies
+ * [Getting Started](https://github.com/craterdog/java-collection-framework/wiki/getting-started)
+   * [Maven Dependencies](https://github.com/craterdog/java-collection-framework/wiki/getting-started#maven-dependencies)
    * [Java Docs](http://craterdog.github.io/java-collection-framework/3.3/index.html)
    * [Release Notes](https://github.com/craterdog/java-collection-framework/wiki/releases)
-   * FAQ
+   * [FAQ](https://github.com/craterdog/java-collection-framework/wiki/faq)
 
  * [Interfaces](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces)
    * `Iteratable<E>`
@@ -41,10 +41,10 @@
    * `UniversalHashFunction`
 
  * Code Examples
-   * [Bags](https://github.com/craterdog/java-collection-framework/wiki/java-collection-classes#bag-e)
-   * [Sets](https://github.com/craterdog/java-collection-framework/wiki/java-collection-classes#set-e)
-   * [Lists](https://github.com/craterdog/java-collection-framework/wiki/java-collection-classes#list-e)
-   * [Dictionaries](https://github.com/craterdog/java-collection-framework/wiki/java-collection-classes#dictionary-e)
-   * [Maps](https://github.com/craterdog/java-collection-framework/wiki/java-collection-classes#map-k,-v)
-   * [Queues](https://github.com/craterdog/java-collection-framework/wiki/java-collection-classes#queue-e)
-   * [Stacks](https://github.com/craterdog/java-collection-framework/wiki/java-collection-classes#stack-e)
+   * [Bags](https://github.com/craterdog/java-collection-framework/wiki/java-collection-classes#bage)
+   * [Sets](https://github.com/craterdog/java-collection-framework/wiki/java-collection-classes#sete)
+   * [Lists](https://github.com/craterdog/java-collection-framework/wiki/java-collection-classes#liste)
+   * [Dictionaries](https://github.com/craterdog/java-collection-framework/wiki/java-collection-classes#dictionarye)
+   * [Maps](https://github.com/craterdog/java-collection-framework/wiki/java-collection-classes#mapk-v)
+   * [Queues](https://github.com/craterdog/java-collection-framework/wiki/java-collection-classes#queuee)
+   * [Stacks](https://github.com/craterdog/java-collection-framework/wiki/java-collection-classes#stacke)
