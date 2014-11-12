@@ -19,8 +19,4 @@ the following nice features:
  * *self-optimizing* implementations
  * a well designed *framework* in which to work
 
-## Release Notes
- * [Release 3.3 (November 2014)](https://github.com/craterdog/java-collection-framework/wiki/Release-Notes#release-33-november-2014)
- * [Release 3.0 (October 2014)](https://github.com/craterdog/java-collection-framework/wiki/Release-Notes#release-30-october-2014)
- * [earlier releases...](https://github.com/craterdog/java-collection-framework/wiki/Release-Notes)
-
+To begin using the _Crater Dog Technologies™_ Java Collection Framework, follow the links displayed in the sidebar to the right.
