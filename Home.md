@@ -1,4 +1,4 @@
-# Java Collection Framework
+## Java Collection Framework
 The Java language development team that created the original java.util collection classes was fairly new to object oriented design and collection frameworks and therefore made some common mistakes:
  * using implementation inheritance instead of delegation (a Stack is not a Vector!)
  * exposing underlying implementations (e.g. hashtable, linked list, and tree)
@@ -26,28 +26,28 @@ of behavior for the collection classes that make up the framework. For a full sc
 
 ![Java Collection Interfaces](https://github.com/craterdog/java-collection-framework/blob/master/docs/images/Interfaces.png)
 
-### `Iteratable<E>`
+#### `Iteratable<E>`
 TBD
 
-### `Accessible<E>`
+#### `Accessible<E>`
 TBD
 
-### `Sortable<E>`
+#### `Sortable<E>`
 TBD
 
-### `Ordered<E>`
+#### `Ordered<E>`
 TBD
 
-### `Indexed<E>`
+#### `Indexed<E>`
 TBD
 
-### `Associative<E>`
+#### `Associative<E>`
 TBD
 
-### `LIFO<E>`
+#### `LIFO<E>`
 TBD
 
-### `FIFO<E>`
+#### `FIFO<E>`
 TBD
 
 ## Abstractions
@@ -55,25 +55,25 @@ The framework itself is implemented using a set of abstract classes that impleme
 
 ![Java Collection Abstractions](https://github.com/craterdog/java-collection-framework/blob/master/docs/images/Abstractions.png)
 
-### `Collection<E>`
+#### `Collection<E>`
 TBD
 
-### `OrderedCollection<E>`
+#### `OrderedCollection<E>`
 TBD
 
-### `SortableCollection<E>`
+#### `SortableCollection<E>`
 TBD
 
-### `Comparator<E>`
+#### `Comparator<E>`
 TBD
 
-### `Sorter<E>`
+#### `Sorter<E>`
 TBD
 
-### `Iterator<E>`
+#### `Iterator<E>`
 TBD
 
-### `Manipulator<E>`
+#### `Manipulator<E>`
 TBD
 
 ## Classes
@@ -81,22 +81,22 @@ And finally, the classes themselves inherit from the framework abstractions and 
 
 ![Java Collection Interfaces](https://github.com/craterdog/java-collection-framework/blob/master/docs/images/Classes.png)
 
-### Set
+#### `Set<E>`
 TBD
 
-### Bag
+#### `Bag<E>`
 TBD
 
-### Map
+#### `Map<E>`
 TBD
 
-### List
+#### `List<E>`
 TBD
 
-### Stack
+#### `Stack<E>`
 TBD
 
-### Queue
+#### `Queue<E>`
 TBD
 
 ## Code Examples
