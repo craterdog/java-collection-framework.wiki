@@ -9,7 +9,10 @@ TBD
 #### `Bag<E>`
 TBD
 
-#### `Map<E>`
+#### `Dictionary<E>`
+TBD
+
+#### `Map<K, V>`
 TBD
 
 #### `List<E>`
