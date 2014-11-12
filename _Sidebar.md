@@ -1,9 +1,9 @@
- * Home
+ * [Home](https://github.com/craterdog/java-collection-framework/wiki)
 
  * Getting Started
    * Maven Dependencies
-   * Java Docs
-   * Release Notes
+   * [Java Docs](http://craterdog.github.io/java-collection-framework/3.3/index.html)
+   * [Release Notes](https://github.com/craterdog/java-collection-framework/wiki/releases)
    * FAQ
 
  * Interfaces
