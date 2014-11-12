@@ -22,7 +22,7 @@ Subsequent additions to the java.util package helped address some of these issue
 
 ## Interfaces
 The Java Collection Framework is loosely coupled via a set of interfaces that define specific aspects
-of behavior for the collection classes that make up the framework.
+of behavior for the collection classes that make up the framework. For a full screen view of this picture, click [here](https://github.com/craterdog/java-collection-framework/blob/master/docs/images/Interfaces.png).
 
 ![Java Collection Interfaces](https://github.com/craterdog/java-collection-framework/blob/master/docs/images/Interfaces.png)
 
@@ -51,7 +51,7 @@ TBD
 TBD
 
 ## Abstractions
-The framework itself is implemented using a set of abstract classes that implement the interfaces defined above.
+The framework itself is implemented using a set of abstract classes that implement the interfaces defined above. For a full screen view of this picture, click [here](https://github.com/craterdog/java-collection-framework/blob/master/docs/images/Abstractions.png).
 
 ![Java Collection Abstractions](https://github.com/craterdog/java-collection-framework/blob/master/docs/images/Abstractions.png)
 
@@ -77,7 +77,7 @@ TBD
 TBD
 
 ## Classes
-And finally, the classes themselves inherit from the framework abstractions and provide the concrete functionality desired by the programmer.
+And finally, the classes themselves inherit from the framework abstractions and provide the concrete functionality desired by the programmer. For a full screen view of this picture, click [here](https://github.com/craterdog/java-collection-framework/blob/master/docs/images/Classes.png).
 
 ![Java Collection Interfaces](https://github.com/craterdog/java-collection-framework/blob/master/docs/images/Classes.png)
 
