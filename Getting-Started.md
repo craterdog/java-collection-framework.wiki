@@ -23,6 +23,7 @@ No need to worry about the underlying implementation of each type of collection,
 self-optimizing and adjust automatically to varying read/update percentages.
 
 ## Java Docs
+The javadocs for each release of the Crater Dog Technologies™ Java Collection Framework can be found here:
  * [java-collection-framework 3.3](http://craterdog.github.io/java-collection-framework/3.3/index.html)
  * [java-collection-framework 3.0](http://craterdog.github.io/java-collection-framework/3.0/index.html)
 
