@@ -1,12 +1,12 @@
 ## Java Collection Framework
-The Java language development team that created the original java.util collection classes was fairly new to object oriented design and collection frameworks and therefore made some common mistakes:
- * using implementation inheritance instead of delegation (a Stack is not a Vector!)
+The Java language development team that created the original `java.util` collection classes was fairly new to object oriented design and collection frameworks and therefore made some common mistakes:
+ * using implementation inheritance instead of delegation (a `Stack` is **not** a `Vector`!)
  * exposing underlying implementations (e.g. hashtable, linked list, and tree)
- * confusing ordered and sortable collections (e.g. SortedSet)
+ * confusing _ordered_ and _sortable_ collections (e.g. `SortedSet` which is really an _ordered_ set)
 
 We forgive them, however, since they got a lot of things right :wink:.
 
-Subsequent additions to the java.util package helped address some of these issues, but the designers were somewhat constrained by the original mistakes to maintain backward compatibility.
+Subsequent additions to the `java.util` package helped address some of these issues, but the designers were somewhat constrained by the original mistakes to maintain backward compatibility.
 
 ## Table of Contents
  * [Release Notes](#release-notes)
