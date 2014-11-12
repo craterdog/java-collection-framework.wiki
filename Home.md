@@ -10,36 +10,94 @@ Subsequent additions to the java.util package helped address some of these issue
 
 ## Table of Contents
  * [Release Notes](#release-notes)
- * [Bag](#bag)
- * [Set](#set)
- * [List](#list)
- * [Dictionary](#dictionary)
- * [Map](#map)
- * [Stack](#stack)
- * [Queue](#queue)
+ * [Interfaces](#interfaces)
+ * [Abstractions](#abstractions)
+ * [Classes](#classes)
+ * [Code Examples](#code-examples)
 
 ## Release Notes
  * [Release 3.3 (November 2014)](https://github.com/craterdog/java-collection-framework/wiki/Release-Notes#release-33-november-2014)
  * [Release 3.0 (October 2014)](https://github.com/craterdog/java-collection-framework/wiki/Release-Notes#release-30-october-2014)
  * [earlier releases...](https://github.com/craterdog/java-collection-framework/wiki/Release-Notes)
- 
-## Bag
+
+## Interfaces
+The Java Collection Framework is loosely coupled via a set of interfaces that define specific aspects
+of behavior for the collection classes that make up the framework.
+
+![Java Collection Interfaces](https://github.com/craterdog/java-collection-framework/blob/master/docs/images/Interfaces.png)
+
+### `Iteratable<E>`
 TBD
 
-## Set
+### `Accessible<E>`
 TBD
 
-## List
+### `Sortable<E>`
 TBD
 
-## Dictionary
+### `Ordered<E>`
 TBD
 
-## Map
+### `Indexed<E>`
 TBD
 
-## Stack
+### `Associative<E>`
 TBD
 
-## Queue
+### `LIFO<E>`
+TBD
+
+### `FIFO<E>`
+TBD
+
+## Abstractions
+The framework itself is implemented using a set of abstract classes that implement the interfaces defined above.
+
+![Java Collection Abstractions](https://github.com/craterdog/java-collection-framework/blob/master/docs/images/Abstractions.png)
+
+### `Collection<E>`
+TBD
+
+### `OrderedCollection<E>`
+TBD
+
+### `SortableCollection<E>`
+TBD
+
+### `Comparator<E>`
+TBD
+
+### `Sorter<E>`
+TBD
+
+### `Iterator<E>`
+TBD
+
+### `Manipulator<E>`
+TBD
+
+## Classes
+And finally, the classes themselves inherit from the framework abstractions and provide the concrete functionality desired by the programmer.
+
+![Java Collection Interfaces](https://github.com/craterdog/java-collection-framework/blob/master/docs/images/Classes.png)
+
+### Set
+TBD
+
+### Bag
+TBD
+
+### Map
+TBD
+
+### List
+TBD
+
+### Stack
+TBD
+
+### Queue
+TBD
+
+## Code Examples
 TBD
