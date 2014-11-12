@@ -19,7 +19,6 @@ The implementations have been optimized for performance and are used to implemen
 #### Quick Links
  * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.0%7Cjar)
  * [Java Docs](http://craterdog.github.io/java-collection-framework/3.0/index.html)
- * [Issue Tracking](https://github.com/craterdog/java-collection-framework/issues?q=milestone%3A%22Release+3.0%22)
 
 #### Summary of Changes
 This is the first stable release of the `java-collections-framework` project.
