@@ -51,7 +51,7 @@ TBD
 TBD
 
 ## Abstractions
-The framework itself is implemented using a set of abstract classes that implement the interfaces defined above. For a full screen view of this picture, click [here](https://raw.githubusercontent.com/craterdog/java-collection-framework/blob/master/docs/images/Abstractions.png).
+The framework itself is implemented using a set of abstract classes that implement the interfaces defined above. For a full screen view of this picture, click [here](https://raw.githubusercontent.com/craterdog/java-collection-framework/master/docs/images/Abstractions.png).
 
 ![Java Collection Abstractions](https://github.com/craterdog/java-collection-framework/blob/master/docs/images/Abstractions.png)
 
@@ -77,7 +77,7 @@ TBD
 TBD
 
 ## Classes
-And finally, the classes themselves inherit from the framework abstractions and provide the concrete functionality desired by the programmer. For a full screen view of this picture, click [here](https://raw.githubusercontent.com/craterdog/java-collection-framework/blob/master/docs/images/Classes.png).
+And finally, the classes themselves inherit from the framework abstractions and provide the concrete functionality desired by the programmer. For a full screen view of this picture, click [here](https://raw.githubusercontent.com/craterdog/java-collection-framework/master/docs/images/Classes.png).
 
 ![Java Collection Interfaces](https://github.com/craterdog/java-collection-framework/blob/master/docs/images/Classes.png)
 
