@@ -21,7 +21,7 @@ the following nice features:
  * a well designed *framework* in which to work
 
 ## Intuitive Indexing
-There is a long standing tradition of using _zero-based_ indexing when accessing arrays and collections. This dates back to the days of **C** where the indexes were referring directly to offsets in memory. The need for this convention has long passed, and it is now time to follow a more intuitive indexing strategy that makes sense to humans and fits in nicely with the newer _reversed_ indexing supported by many newer scripting languages. The _Crater Dog Technologies™_ collections use _ordinal-based_ indexing as follows:
+There is a long standing tradition of using _zero-based_ indexing when accessing arrays and collections. This dates back to the days of **C** where the indexes were referring directly to offsets in memory. The need for this convention has long passed, and it is now time to follow a more intuitive indexing strategy that makes sense to humans and fits in better with the additional _reversed_ indexing style supported by many of the newer scripting languages. The _Crater Dog Technologies™_ collections use _ordinal-based_ indexing as follows:
 
     Index:       1         2        3        4         5
       or    [ "first", "second", "third", "fourth", "last" ]
