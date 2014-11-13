@@ -10,6 +10,9 @@ This interface is supported by all collections and allows them to be iterated th
  * `int getNumberOfElements()`
  * `boolean isEmpty()`
  * `void removeAllElements()`
+ * `void toArray(E[] array)`
+ * `String toString()`
+ * `String toString(String indentation)`
 
 Note, this interface extends the standard `java.lang.Iterable<E>` interface allowing all of the collections in the _Java Collection Framework_ to integrate with the Java language constructs that support it.
 
