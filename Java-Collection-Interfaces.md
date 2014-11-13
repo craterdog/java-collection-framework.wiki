@@ -54,8 +54,16 @@ This interface is supported by the collections that allow their elements to be a
 
 This interface extends the `Iteratable<E>` interface and includes all of its methods as well.
 
-#### `Associative<E>`
-TBD
+#### `Associative<K, V>`
+This interface is supported by the collections that allow their elements to be accessed using arbitrary typed indexes. The indexes are the _keys_ in the key-value pairs managed by the collections. This interface defines the following methods:
+ * `void associateKeyWithValue(K key, V value)`
+ * `Iteratable<? super K> getKeys()`
+ * `Iteratable<? super V> getValues()`
+ * `Iteratable<Association<K, V>> getAssociations()`
+ * `V getValueForKey(K key)`
+ * `V removeValueForKey(K key)`
+
+This interface extends the `Iteratable<E>` interface where the type for `E` is `Association<K, V>` and includes all of its methods as well.
 
 #### `LIFO<E>`
 TBD
