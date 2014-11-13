@@ -13,6 +13,22 @@ This interface is supported by all collections and allows them to be iterated th
 
 Note, this interface extends the standard `java.lang.Iterable<E>` interface allowing all of the collections in the _Java Collection Framework_ to integrate with the Java language constructs that support it.
 
+#### `LIFO<E>`
+This interface is supported by the collections that allow their elements to be accessed in _last in first out_ (LIFO) order. It defines the following methods:
+ * `E getTopElement()`
+ * `E popTopElement()`
+ * `void pushTopElement(E element)`
+
+This interface extends the `Iteratable<E>` interface and includes all of its methods as well.
+
+#### `FIFO<E>`
+This interface is supported by the collections that allow their elements to be accessed in _first in first out_ (FIFO) order. It defines the following methods:
+ * `void addTailElement(E element)`
+ * `E getHeadElement()`
+ * `E removeElement()`
+
+This interface extends the `Iteratable<E>` interface and includes all of its methods as well.
+
 #### `Accessible<E>`
 This interface is supported by the collections that allow _random_ access to its elements. It defines the following methods:
  * `boolean addElement(E element)`
@@ -64,9 +80,3 @@ This interface is supported by the collections that allow their elements to be a
  * `V removeValueForKey(K key)`
 
 This interface extends the `Iteratable<E>` interface where the type for `E` is `Association<K, V>` and includes all of its methods as well.
-
-#### `LIFO<E>`
-TBD
-
-#### `FIFO<E>`
-TBD
