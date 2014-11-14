@@ -55,7 +55,7 @@ This interface extends the `Iteratable<E>` interface and includes all of its met
 This interface is supported by the collections that allow their elements to be sorted in arbitrary ways. By default, the elements will be in the order in which they were added to the collection. This interface defines the following methods:
  * `Iterator<E> createDefaultManipulator()`
  * `void sortElements(java.util.Comparator<? super E> comparator)`
- * `void sortElements(Sorter<E> sorter, java.util.Comparator<? super E> comparator, )`
+ * `void sortElements(Sorter<E> sorter, java.util.Comparator<? super E> comparator)`
 
 This interface extends the `Iteratable<E>` interface and includes all of its methods as well.
 
