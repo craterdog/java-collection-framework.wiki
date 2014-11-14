@@ -1,4 +1,4 @@
-The Java Collection Framework itself is implemented using a set of abstract classes that implement the interfaces defined above. For a more detailed view of the model below, click [here](https://raw.githubusercontent.com/craterdog/java-collection-framework/master/docs/images/Abstractions.png).
+The _Java Collection Framework_ itself is implemented using a set of abstract classes that implement the interfaces defined above. For a more detailed view of the model below, click [here](https://raw.githubusercontent.com/craterdog/java-collection-framework/master/docs/images/Abstractions.png).
 
 ![Java Collection Abstractions](https://github.com/craterdog/java-collection-framework/blob/master/docs/images/AbstractionsOverview.png)
 
