@@ -37,9 +37,9 @@ This abstract class defines a framework for each concrete sorter class that sort
 #### `Iterator<E>`
 This abstract class extends the `java.util.Iterator<E>` interface and defines a framework for each concrete iterator class that allows the iteration over a collection's elements. The iterator points at the slots on either side of the elements in the collection:
 ```
-          [element 1]   [element 2]   [element 3]  ...  [element N]
-        ^             ^             ^             ^   ^             ^
-     at start                                                    at end
+     [element 1]   [element 2]   [element 3]  ...  [element N]
+   ^             ^             ^             ^   ^             ^
+at start                                                    at end
 ```
 This abstract class defines the following methods which must be implemented by each concrete subclass:
  * `boolean hasNextElement()`
@@ -53,9 +53,9 @@ This abstract class defines the following methods which must be implemented by e
 #### `Manipulator<E>`
 This abstract class extends the framework provided by the `Iterator<E>` abstract class by providing additional method definitions which must be implemented by each concrete subclass. As with the iterator, the manipulator points at the slots on either side of the elements in the collection:
 ```
-          [element 1]   [element 2]   [element 3]  ...  [element N]
-        ^             ^             ^             ^   ^             ^
-     at start                                                    at end
+     [element 1]   [element 2]   [element 3]  ...  [element N]
+   ^             ^             ^             ^   ^             ^
+at start                                                    at end
 ```
 However, the manipulator defines the following additional methods which can be used to manipulate the elements in the collection:
  * `void insertElement(E element)`
