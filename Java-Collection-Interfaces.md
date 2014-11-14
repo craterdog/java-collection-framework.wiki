@@ -45,17 +45,17 @@ This interface is supported by the collections that allow _random_ access to its
 
 This interface extends the `Iteratable<E>` interface and includes all of its methods as well.
 
+#### `Ordered<E>`
+This interface is supported by the collections that automatically order their elements using a specific comparison mechanism defined by a class that implements the `java.util.Comparator<E>` interface. It defines the following methods:
+ * `java.util.Comparator<? super E> getComparator()`
+
+This interface extends the `Iteratable<E>` interface and includes all of its methods as well.
+
 #### `Sortable<E>`
 This interface is supported by the collections that allow their elements to be sorted in arbitrary ways. By default, the elements will be in the order in which they were added to the collection. This interface defines the following methods:
  * `Iterator<E> createDefaultManipulator()`
  * `void sortElements(java.util.Comparator<? super E> comparator)`
  * `void sortElements(Sorter<E> sorter, java.util.Comparator<? super E> comparator, )`
-
-This interface extends the `Iteratable<E>` interface and includes all of its methods as well.
-
-#### `Ordered<E>`
-This interface is supported by the collections that automatically order their elements using a specific comparison mechanism. It defines the following methods:
- * `java.util.Comparator<? super E> getComparator()`
 
 This interface extends the `Iteratable<E>` interface and includes all of its methods as well.
 
