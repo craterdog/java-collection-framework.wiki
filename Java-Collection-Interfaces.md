@@ -15,19 +15,19 @@ This interface is supported by all collections and allows them to be iterated th
 
 Note, this interface extends the standard `java.lang.Iterable<E>` interface allowing all of the collections in the _Java Collection Framework_ to integrate with the Java language constructs that support it.
 
-#### `LIFO<E>`
-This interface is supported by the collections that allow their elements to be accessed in _last in first out_ (LIFO) order. It defines the following methods:
- * `void pushElementOnTop(E element)`
- * `E getTopElement()`
- * `E popElementOffTop()`
-
-This interface extends the `Iteratable<E>` interface and includes all of its methods as well.
-
 #### `FIFO<E>`
 This interface is supported by the collections that allow their elements to be accessed in _first in first out_ (FIFO) order. It defines the following methods:
  * `void addElementToTail(E element)`
  * `E getHeadElement()`
  * `E removeElementFromHead()`
+
+This interface extends the `Iteratable<E>` interface and includes all of its methods as well.
+
+#### `LIFO<E>`
+This interface is supported by the collections that allow their elements to be accessed in _last in first out_ (LIFO) order. It defines the following methods:
+ * `void pushElementOnTop(E element)`
+ * `E getTopElement()`
+ * `E popElementOffTop()`
 
 This interface extends the `Iteratable<E>` interface and includes all of its methods as well.
 
