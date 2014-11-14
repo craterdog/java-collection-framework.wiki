@@ -21,10 +21,18 @@ are optimized for the particular implementation. This abstract class implements 
  * `java.lang.String toString(java.lang.String indentation)`
 
 #### `OrderedCollection<E>`
-TBD
+This abstract class extends the default implementations provided by the `Collection<E>` abstract class by providing additional implementations for many of the methods defined in the `Ordered<E>` interface. Again, concrete subclasses may override some of these methods with implementation specific methods that are optimized for the particular implementation. This abstract class implements the following methods:
+ * `boolean addElement(E element)`
+ * `boolean containsElement(E element)`
+ * `Iterator<E> createDefaultIterator()`
+ * `int getNumberOfElements()`
+ * `void removeAllElements()`
+ * `boolean removeElement(E element)`
 
 #### `SortableCollection<E>`
-TBD
+This abstract class also extends the default implementations provided by the `Collection<E>` abstract class by providing additional implementations for many of the methods defined in the `Sortable<E>` interface. As above, concrete subclasses may override some of these methods with implementation specific methods that are optimized for the particular implementation. This abstract class implements the following methods:
+ * `void sortElements(java.util.Comparator<? super E> comparator)`
+ * `void sortElements(Sorter<E> sorter, java.util.Comparator<? super E> comparator)`
 
 #### `Comparator<E>`
 TBD
