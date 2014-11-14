@@ -35,11 +35,12 @@
    * [`Stack<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-classes#stacke)
 
  * [Underlying Primitives](https://github.com/craterdog/java-collection-framework/wiki/java-collection-primitives)
-   * `DynamicArray<E>`
-   * `HashTable<E>`
-   * `LinkedList<E>`
-   * `RandomizedTree<E>`
-   * `UniversalHashFunction`
+   * [`DynamicArray<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-primitives#dynamicarraye)
+   * [`HashTable<K, V>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-primitives#hashtablek-v)
+   * [`Link<T>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-primitives#linkt)
+   * [`LinkedList<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-primitives#linkedliste)
+   * [`RandomizedTree<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-primitives#randomizedtreee)
+   * [`UniversalHashFunction`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-primitives#universalhashfunction)
 
  * Code Examples
    * [Bags](https://github.com/craterdog/java-collection-framework/wiki/java-collection-classes#bage)
