@@ -3,19 +3,19 @@ of behavior for the collection classes that make up the framework. For a more de
 
 ![Java Collection Interfaces](https://github.com/craterdog/java-collection-framework/blob/master/docs/images/InterfacesOverview.png)
 
+#### `Composite`
+This interface is provided by the [`java-core-interfaces`](https://github.com/craterdog/java-core-interfaces) project and allows all collections to be turned into canonically formatted strings that handle nesting correctly. It defines the following methods:
+ * `String toString()`
+ * `String toString(String indentation)`
+
 #### `Sequential<E>`
-This interface is provided by the [`java-core-interfaces`](https://github.com/craterdog/java-core-interfaces) project and is supported by all collections. It allows them to be cursorily inspected and iterated over. It defines the following methods:
+This interface is also provided by the [`java-core-interfaces`](https://github.com/craterdog/java-core-interfaces) project and is supported by all collections. It allows them to be cursorily inspected and iterated over. It defines the following methods:
  * `java.util.Iterator<E> iterator()`
  * `boolean isEmpty()`
  * `int getNumberOfElements()`
  * `void toArray(E[] array)`
 
 Note, this interface extends the standard `java.lang.Iterable<E>` interface allowing all of the collections in the _Java Collection Framework_ to integrate with the Java language constructs that support it.
-
-#### `Composite`
-This interface is also provided by the [`java-core-interfaces`](https://github.com/craterdog/java-core-interfaces) project and allows all collections to be turned into canonically formatted strings that handle nesting correctly. It defines the following methods:
- * `String toString()`
- * `String toString(String indentation)`
 
 #### `Accessible<E>`
 This interface is supported by the collections that allow _random_ access to its elements. It defines the following methods:
