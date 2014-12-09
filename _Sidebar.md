@@ -8,8 +8,8 @@
    * [FAQ](https://github.com/craterdog/java-collection-framework/wiki/faq)
 
  * [Interfaces](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces)
-   * [`Sequential<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces#sequentiale)
    * [`Composite`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces#composite)
+   * [`Sequential<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces#sequentiale)
    * [`Accessible<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces#accessiblee)
    * [`Dynamic<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces#dynamice)
    * [`FIFO<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces#fifoe)
