@@ -49,6 +49,8 @@ This abstract class also extends the default implementations provided by the `Op
  * `void sortElements()`
  * `void sortElements(java.util.Comparator<? super E> comparator)`
  * `void sortElements(Sorter<E> sorter, java.util.Comparator<? super E> comparator)`
+
+It also implements these (static) functions: 
  * `static SortableCollection<E> concatenate(SortableCollection<E> collection1, SortableCollection<E> collection2)`
 
 #### `Sorter<E>`
