@@ -1,3 +1,14 @@
+This page provides simple coding examples for each of the collection classes:
+ * [Bags](#bags)
+ * [Sets](#sets)
+ * [Lists](#lists)
+ * [Dictionaries](#dictionaries)
+ * [Maps](#maps)
+ * [Queues](#queues)
+ * [Stacks](#stacks)
+
+The generated output for each example is also shown.
+
 #### Bags
 Here is some simple example code using the `Bag` class:
 ```java
