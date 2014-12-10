@@ -44,7 +44,6 @@
    * [`Link<T>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-primitives#linkt)
    * [`LinkedList<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-primitives#linkedliste)
    * [`RandomizedTree<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-primitives#randomizedtreee)
-   * [`UniversalHashFunction`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-primitives#universalhashfunction)
 
  * Code Examples
    * [Bags](https://github.com/craterdog/java-collection-framework/wiki/java-collection-classes#bage)
