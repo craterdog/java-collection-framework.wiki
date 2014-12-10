@@ -245,3 +245,189 @@ It generates the following output:
     delta: 4
 ]
 ```
+
+#### Maps
+Here is some simple example code using the `Map` class:
+```java
+    // Create an empty map
+    Map<URL, Double> stocks = new Map<>();
+    logger.info("Start with an empty map of stock prices: {}", stocks);
+
+    // Add some closing stock prices to it
+    URL apple = new URL("http://apple.com");
+    stocks.associateKeyWithValue(apple, 112.40);
+    URL google = new URL("http://google.com");
+    stocks.associateKeyWithValue(google, 526.98);
+    URL amazon = new URL("http://amazon.com");
+    stocks.associateKeyWithValue(amazon, 306.64);
+    logger.info("Add some closing stock prices: {}", stocks);
+
+    // Retrieve the closing price for Google
+    double price = stocks.getValueForKey(google);
+    logger.info("Google's closing stock price is {}", price);
+
+    // Sort the stock prices by company URL
+    stocks.sortElements();
+    logger.info("The stock prices sorted by company web site: {}", stocks);
+```
+
+It generates the following output:
+```
+[main] INFO Start with an empty map of stock prices: []
+[main] INFO Add some closing stock prices: [
+    http://apple.com: 112.4,
+    http://google.com: 526.98,
+    http://amazon.com: 306.64
+]
+[main] INFO Google's closing stock price is 526.98
+[main] INFO The stock prices sorted by company web site: [
+    http://amazon.com: 306.64,
+    http://apple.com: 112.4,
+    http://google.com: 526.98
+]
+```
+
+#### Queues
+Here is some simple example code that uses the `Queue` class. First, we define a `Producer` class that puts things on the queue:
+```java
+private class Producer implements Runnable {
+    private final Queue<Integer> queue;
+
+    private Producer(Queue<Integer> queue) {
+        this.queue = queue;
+    }
+
+    @Override
+    public void run() {
+        logger.info("  The producer thread has started...");
+        try {
+            for (int i = 0; i < 100; i++) {
+                queue.addElementToTail(i);
+            }
+        } catch (InterruptedException ex) {
+            logger.info("  The producer thread was interrupted.");
+        }
+        logger.info("  The producer thread has completed.");
+    }
+}
+```
+
+Next, we define a `Consumer` class that pulls things off the queue:
+```java
+private class Consumer implements Runnable {
+    private final Queue<Integer> queue;
+
+    private Consumer(Queue<Integer> queue) {
+        this.queue = queue;
+    }
+
+    @Override
+    public void run() {
+        logger.info("  A consumer thread has started...");
+        try {
+            for (int i = 0; i < 50; i++) {
+                queue.removeElementFromHead();
+            }
+        } catch (InterruptedException ex) {
+            logger.info("  A consumer thread was interrupted.");
+        }
+        logger.info("  A consumer thread has completed.");
+    }
+}
+```
+
+And finally, we define code that uses these classes:
+```java
+    // Allocate an empty queue
+    Queue<Integer> queue = new Queue<>(256);  // capacity of 256 elements
+
+    // Start up some consumers
+    Consumer consumer1 = new Consumer(queue);
+    new Thread(consumer1).start();
+    Consumer consumer2 = new Consumer(queue);
+    new Thread(consumer2).start();
+
+    // Start up a producer
+    Producer producer = new Producer(queue);
+    new Thread(producer).start();
+
+    // Wait for them to process the messages
+    Thread.sleep(200);
+```
+
+It generates the following output:
+```
+[Thread-0] INFO A consumer thread has started...
+[Thread-1] INFO A consumer thread has started...
+[Thread-2] INFO The producer thread has started...
+[Thread-2] INFO The producer thread has completed.
+[Thread-0] INFO A consumer thread has completed.
+[Thread-1] INFO A consumer thread has completed.
+```
+
+#### Stacks
+Here is some simple example code using the `Stack` class:
+```java
+    // Allocate an empty stack
+    Stack<String> stack = new Stack<>();
+    logger.info("Start with an empty stack: {}", stack);
+
+    // Push a rock onto it
+    String rock = "rock";
+    stack.pushElementOnTop(rock);
+    assert stack.getTopElement().equals(rock);
+    logger.info("Push a rock on it: {}", stack);
+
+    // Push paper onto it
+    String paper = "paper";
+    stack.pushElementOnTop(paper);
+    assert stack.getTopElement().equals(paper);
+    logger.info("Push paper on it: {}", stack);
+
+    // Push scissors onto it
+    String scissors = "scissors";
+    stack.pushElementOnTop(scissors);
+    assert stack.getTopElement().equals(scissors);
+    assert stack.getNumberOfElements() == 3;
+    logger.info("Push scissors on it: {}", stack);
+
+    // Pop off the scissors
+    assert stack.popElementOffTop().equals(scissors);
+    assert stack.getNumberOfElements() == 2;
+    logger.info("Pop scissors from it: {}", stack);
+
+    // Pop off the paper
+    assert stack.popElementOffTop().equals(paper);
+    assert stack.getNumberOfElements() == 1;
+    logger.info("Pop paper from it: {}", stack);
+
+    // Pop off the rock
+    assert stack.popElementOffTop().equals(rock);
+    assert stack.isEmpty();
+    logger.info("Pop rock from it: {}", stack);
+```
+
+It generates the following output:
+```
+[main] INFO Start with an empty stack: []
+[main] INFO Push a rock on it: [
+    rock
+]
+[main] INFO Push paper on it: [
+    rock,
+    paper
+]
+[main] INFO Push scissors on it: [
+    rock,
+    paper,
+    scissors
+]
+[main] INFO Pop scissors from it: [
+    rock,
+    paper
+]
+[main] INFO Pop paper from it: [
+    rock
+]
+[main] INFO Pop rock from it: []
+```
