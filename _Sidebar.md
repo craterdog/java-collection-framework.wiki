@@ -45,12 +45,3 @@
    * [`Link<T>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-primitives#linkt)
    * [`LinkedList<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-primitives#linkedliste)
    * [`RandomizedTree<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-primitives#randomizedtreee)
-
- * [Code Examples](https://github.com/craterdog/java-collection-framework/wiki/code-examples)
-   * [Bags](https://github.com/craterdog/java-collection-framework/wiki/code-examples#bags)
-   * [Sets](https://github.com/craterdog/java-collection-framework/wiki/code-examples#sets)
-   * [Lists](https://github.com/craterdog/java-collection-framework/wiki/code-examples#lists)
-   * [Dictionaries](https://github.com/craterdog/java-collection-framework/wiki/code-examples#dictionaries)
-   * [Maps](https://github.com/craterdog/java-collection-framework/wiki/code-examples#maps)
-   * [Queues](https://github.com/craterdog/java-collection-framework/wiki/code-examples#queues)
-   * [Stacks](https://github.com/craterdog/java-collection-framework/wiki/code-examples#stacks)
