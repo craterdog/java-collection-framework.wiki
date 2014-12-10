@@ -21,6 +21,8 @@
 
  * [Abstractions](https://github.com/craterdog/java-collection-framework/wiki/java-collection-abstractions)
    * [`Collection<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-abstractions#collectione)
+   * [`ClosedCollection<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-abstractions#closedcollectione)
+   * [`OpenCollection<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-abstractions#opencollectione)
    * [`OrderedCollection<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-abstractions#orderedcollectione)
    * [`SortableCollection<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-abstractions#sortablecollectione)
    * [`Sorter<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-abstractions#sortere)
