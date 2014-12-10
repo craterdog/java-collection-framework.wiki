@@ -7,6 +7,7 @@
    * [Code Examples](https://github.com/craterdog/java-collection-framework/wiki/code-examples)
    * [FAQs](https://github.com/craterdog/java-collection-framework/wiki/frequently-asked-questions)
    * [Release Notes](https://github.com/craterdog/java-collection-framework/wiki/releases)
+   * [Contributing to the Project](https://github.com/craterdog/java-collection-framework/wiki/getting-started#contributing-to-the-project)
 
  * [Interfaces](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces)
    * [`Composite`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces#composite)
