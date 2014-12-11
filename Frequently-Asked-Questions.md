@@ -8,7 +8,8 @@ This is obviously a great question to ask since so many projects already use the
 There is a long standing tradition of using zero-based indexing when accessing arrays and collections. This dates back to the days of **C** where the indexes were referring directly to offsets in memory. The need for this convention has long passed, and it is now time to follow a more intuitive indexing strategy that makes sense to humans and fits in better with the additional reversed indexing style supported by many of the newer scripting languages. Humans number things using ordinal numbers "first", "second", "third", or 1, 2, 3. This project uses the same approach for the indexes in its collections.
 
 #### How do the collections "self optimize"?
-
+The primitive collections that underlie the `List`, `Dictionary`, `Map`, `Queue`, and `Stack` collections manage the size of the arrays that are used to store their elements. When an array gets full, its size is doubled. When an array gets to 1/4 full, its size is halved. This approach ensures that memory is reclaimed as the size of the collections shrink. The implementations also originally optimized the underlying structure between an _array_ and a _linked list_ based on the ratio of reads to writes but performance analysis found that the array is significantly better in very nearly all cases, so now a _linked list_ is only used to order the associations in the `Map` and `Dictionary` classes, with a _hash table_ being used to index them.
+ 
 #### I know what interfaces and classes are, but what are _abstractions_?
 
 #### Why are the method names so long?
