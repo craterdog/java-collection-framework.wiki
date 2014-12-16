@@ -9,7 +9,7 @@ This page provides simple coding examples for each of the collection classes:
 
 The generated output for each example is also shown.
 
-#### Bags
+### Bags
 Here is some simple example code using the `Bag` class:
 ```java
     // Create an empty bag
@@ -62,7 +62,7 @@ It generates the following output:
 [main] INFO The difference between [1, 2, 3, 4, 4, 5, 6] and [1, 3, 5] is [2, 4, 4, 6]
 ```
 
-#### Sets
+### Sets
 Here is some simple example code using the `Set` class:
 ```java
     // Create some sets
@@ -127,7 +127,7 @@ It generates the following output:
 [main] INFO [1, 2, 3, 4] xor [3, 4, 5, 6] yields [1, 2, 5, 6]
 ```
 
-#### Lists
+### Lists
 Here is some simple example code using the `List` class:
 ```java
     // Create a list with items in it
@@ -204,7 +204,7 @@ It generates the following output:
 [main] INFO Removed [34, 55, 89, 144] from the list: [1, 1, 2, 3, 5, 8, 13, 21]
 ```
 
-#### Dictionaries
+### Dictionaries
 Here is some simple example code using the `Dictionary` class:
 ```java
     // Create a dictionary with some associations in it
@@ -257,7 +257,7 @@ It generates the following output:
 ]
 ```
 
-#### Maps
+### Maps
 Here is some simple example code using the `Map` class:
 ```java
     // Create an empty map
@@ -298,7 +298,7 @@ It generates the following output:
 ]
 ```
 
-#### Queues
+### Queues
 Here is some simple example code that uses the `Queue` class. First, we define a `Producer` class that puts things on the queue:
 ```java
 private class Producer implements Runnable {
@@ -376,7 +376,7 @@ It generates the following output:
 [Thread-1] INFO A consumer thread has completed.
 ```
 
-#### Stacks
+### Stacks
 Here is some simple example code using the `Stack` class:
 ```java
     // Allocate an empty stack
