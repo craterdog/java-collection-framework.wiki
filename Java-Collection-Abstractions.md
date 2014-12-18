@@ -2,7 +2,7 @@ The _Java Collection Framework_ itself is implemented using a set of abstract cl
 
 ![Java Collection Abstractions](https://github.com/craterdog/java-collection-framework/blob/master/docs/images/AbstractionsOverview.png)
 
-### `Collection<E>`
+#### `Collection<E>`
 This abstract class provides default implementations for many of the methods defined in the `Accessible<E>` interface. Concrete subclasses may override some of these methods with implementation specific methods that are optimized for the particular implementation. This abstract class implements the following methods:
  * `java.lang.String toString()`
  * `java.lang.String toString(java.lang.String indentation)`
@@ -15,7 +15,7 @@ This abstract class provides default implementations for many of the methods def
  * `boolean containsAnyElementsIn(java.lang.Iterable<? extends E> collection)`
  * `E[] toArray()`
 
-### `ClosedCollection<E>`
+#### `ClosedCollection<E>`
 This abstract class extends the default implementations provided by the `Collection<E>` abstract class by providing additional attributes and methods that are useful for collections that do not allow their structure to be directly manipulated. This abstract class implements the following methods:
  * `Iterator<E> createDefaultIterator()`
  * `int getNumberOfElements()`
@@ -24,14 +24,14 @@ This abstract class extends the default implementations provided by the `Collect
  * `Collection<E> getElementsInRange(int firstIndex, int lastIndex)`
  * `void removeAllElements()`
 
-### `OpenCollection<E>`
+#### `OpenCollection<E>`
 This abstract class extends the default implementations provided by the `Collection<E>` abstract class by providing additional attributes and methods that are useful for collections that allow their structure to be directly manipulated by implementing the `Dynamic<E>` interface. This abstract class implements the following methods:
  * `int addElements(E[] elements)`
  * `int addElements(Iterable<? extends E> elements)`
  * `int removeElements(E[] elements)`
  * `int removeElements(Iterable<? extends E> elements)`
 
-### `OrderedCollection<E>`
+#### `OrderedCollection<E>`
 This abstract class extends the default implementations provided by the `OpenCollection<E>` abstract class by providing additional implementations for many of the methods defined in the `Ordered<E>` interface. Again, concrete subclasses may override some of these methods with implementation specific methods that are optimized for the particular implementation. This abstract class implements the following methods:
  * `Iterator<E> createDefaultIterator()`
  * `int getNumberOfElements()`
@@ -43,7 +43,7 @@ This abstract class extends the default implementations provided by the `OpenCol
  * `void removeAllElements()`
  * `java.util.Comparator<? super E> getComparator()`
 
-### `SortableCollection<E>`
+#### `SortableCollection<E>`
 This abstract class also extends the default implementations provided by the `OpenCollection<E>` abstract class by providing additional implementations for many of the methods defined in the `Sortable<E>` interface. As above, concrete subclasses may override some of these methods with implementation specific methods that are optimized for the particular implementation. This abstract class implements the following methods:
  * `void shuffleElements()`
  * `void sortElements()`
@@ -53,12 +53,12 @@ This abstract class also extends the default implementations provided by the `Op
 It also implements these (static) functions: 
  * `static SortableCollection<E> concatenate(SortableCollection<E> collection1, SortableCollection<E> collection2)`
 
-### `Sorter<E>`
+#### `Sorter<E>`
 This abstract class defines a framework for each concrete sorter class that sorts the elements in a collection using a specific algorithm and comparator function. It defines the following methods which must be implemented by each concrete subclass:
  * `void sortCollection(SortableCollection<E> collection)`
  * `void sortCollection(SortableCollection<E> collection, java.util.Comparator<? super E> comparator)`
 
-### `Iterator<E>`
+#### `Iterator<E>`
 This abstract class extends the `java.util.Iterator<E>` interface and defines a framework for each concrete iterator class that allows the iteration over a collection's elements. The iterator points at the slots on either side of the elements in the collection:
 ```
      [element 1]   [element 2]   [element 3]  ...  [element N]
@@ -74,7 +74,7 @@ This abstract class defines the following methods which must be implemented by e
  * `boolean hasNextElement()`
  * `E getNextElement()`
 
-### `Manipulator<E>`
+#### `Manipulator<E>`
 This abstract class extends the framework provided by the `Iterator<E>` abstract class by providing additional method definitions which must be implemented by each concrete subclass. As with the iterator, the manipulator points at the slots on either side of the elements in the collection:
 ```
      [element 1]   [element 2]   [element 3]  ...  [element N]
