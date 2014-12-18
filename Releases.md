@@ -1,4 +1,4 @@
-## Release 3.4 (December 2014)
+### Release 3.4 (December 2014)
 
 #### Quick Links
  * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.4%7Cjar)
@@ -15,7 +15,7 @@ The interfaces and abstract classes were refactored to provide more consistency 
  * The private `MergeSorter` and a new `RandomSorter` classes were moved to the `craterdog.collections.primitives` package.
  * The `Collection` abstract class now supports the `java.lang.Comparable` interface.
 
-## Release 3.3 (November 2014)
+### Release 3.3 (November 2014)
 
 #### Quick Links
  * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.3%7Cjar)
@@ -31,7 +31,7 @@ The `craterdog.collections.List` and `craterdog.collections.Map` classes used as
 
 The implementations have been optimized for performance and are used to implement the higher level Crater Dog collections.  We will continue to optimize them over time to get even better performance out of them which should pass on the performance improvements to the higher level collections.
 
-## Release 3.0 (October 2014)
+### Release 3.0 (October 2014)
 
 #### Quick Links
  * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.0%7Cjar)
