@@ -2,7 +2,7 @@ The _Java Collection Classes_ inherit from the framework abstractions and provid
 
 ![Java Collection Classes](https://github.com/craterdog/java-collection-framework/blob/master/docs/images/ClassesOverview.png)
 
-### `Bag<E>`
+#### `Bag<E>`
 This concrete class implements an ordered collection that allows duplicate elements. The elements are automatically ordered using a comparator that implements the standard `java.util.Comparator<E>` interface. The default comparator uses the `java.lang.Comparable<T>.compareTo(T object)` method for the element type. This class implements the following methods:
  * `String toString()`
  * `String toString(String indentation)`
@@ -23,7 +23,7 @@ It also implements these (static) functions:
  * `<E> Bag<E> difference(Bag<E> bag1, Bag<E> bag2)`
  * `<E> Bag<E> merge(Bag<E> bag1, Bag<E> bag2)`
 
-### `Set<E>`
+#### `Set<E>`
 This concrete class implements an ordered collection that does **not** allow duplicate elements. The elements are automatically ordered using a comparator that implements the standard `java.util.Comparator<E>` interface. The default comparator uses the `java.lang.Comparable<T>.compareTo(T object)` method for the element type. This class implements the following methods:
  * `String toString()`
  * `String toString(String indentation)`
@@ -46,7 +46,7 @@ It also implements these (static) functions:
  * `<E> Set<E> or(Set<E> set1, Set<E> set2)`
  * `<E> Set<E> xor(Set<E> set1, Set<E> set2)`
 
-### `List<E>`
+#### `List<E>`
 This concrete class implements a sortable collection that uses implicit numeric (ordinal) indexes to reference its elements. The elements are maintained in the order that they are placed in the list and can be manually reordered at any time. A list may also be sorted using a sorter and comparator that implement as specific sorting algorithm. The default comparator uses the `java.lang.Comparable<T>.compareTo(T object)` method for the element type. This class implements the following methods:
  * `String toString()`
  * `String toString(String indentation)`
@@ -78,7 +78,7 @@ This concrete class implements a sortable collection that uses implicit numeric 
 It also implements these (static) functions:
  * `<E> List<E> concatenate(List<E> list1, List<E> list2)`
 
-### `Dictionary<E>`
+#### `Dictionary<E>`
 This concrete class implements a sortable collection that uses explicit `String` keys to reference its elements. The elements are maintained in the order that they are placed in the dictionary and can be manually reordered at any time. A dictionary may also be sorted using a sorter and comparator that implement as specific sorting algorithm. The default comparator uses the `java.lang.String.compareTo(String object)` method for the element type. This class implements the following methods:
  * `String toString()`
  * `String toString(String indentation)`
@@ -112,7 +112,7 @@ It also implements these (static) functions:
  * `<V> Dictionary<V> concatenate(Dictionary<V> dictionary1, Dictionary<V> dictionary2)`
  * `<V> Dictionary<V> reduce(Dictionary<V> dictionary, Set<String> keys)`
 
-### `Map<K, V>`
+#### `Map<K, V>`
 This concrete class implements a sortable collection that uses explicit arbitrary type keys to reference its elements. The elements are maintained in the order that they are placed in the map and can be manually reordered at any time. A map may also be sorted using a sorter and comparator that implement as specific sorting algorithm. The default comparator uses the `java.lang.Comparable<T>.compareTo(T object)` method for the element type. This class implements the following methods:
  * `String toString()`
  * `String toString(String indentation)`
@@ -146,7 +146,7 @@ It also implements these (static) functions:
  * `<K, V> Map<K, V> concatenate(Map<K, V> map1, Map<K, V> map2)`
  * `<K, V> Map<K, V> reduce(Map<K, V> map, Set<K> keys)`
 
-### `Queue<E>`
+#### `Queue<E>`
 This concrete class implements a closed collection that restricts access to its elements to a _first in first out_ (FIFO) order. It is _thread safe_ so that multiple threads can be putting elements on the queue while other threads are removing elements from the queue. This class implements the following methods:
  * `Iterator<E> createDefaultIterator()`
  * `boolean isEmpty()`
@@ -159,7 +159,7 @@ This concrete class implements a closed collection that restricts access to its 
  * `String toString()`
  * `String toString(String indentation)`
 
-### `Stack<E>`
+#### `Stack<E>`
 This concrete class implements a closed collection that restricts access to its elements to a _last in first out_ (LIFO) order. This class implements the following methods:
  * `Iterator<E> createDefaultIterator()`
  * `boolean isEmpty()`
