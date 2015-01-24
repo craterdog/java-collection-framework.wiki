@@ -1,3 +1,16 @@
+### Release 3.5 (January 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.5%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-collection-framework/3.5/index.html)
+ * [Issue Tracking](https://github.com/craterdog/java-collection-framework/issues?q=milestone%3A%22January+2015%22)
+
+#### Summary of Changes
+The following summarizes the changes in this release:
+ * Fixed a [bug](https://github.com/craterdog/java-collection-framework/issues/10) in the `Collection.compareTo` method that was allowing two different collections of the same length to compare as the same.
+ * Changed the format of the output of the `Collection.toString` method to be JSON using the Jackson framework.
+ * The `pom.xml` file was updated to use the latest (3.9) release of the parent POMs. This updates all inherited dependencies to their latest (or nearly latest) versions.
+
 ### Release 3.4 (December 2014)
 
 #### Quick Links
