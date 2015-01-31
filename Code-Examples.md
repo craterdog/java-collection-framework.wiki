@@ -55,11 +55,11 @@ Here is some simple example code using the `Bag` class:
 
 It generates the following output:
 ```
-[main] INFO [] merged with [1, 3, 5] yields [1, 3, 5]
-[main] INFO [1, 3, 5] merged with [2, 4, 4, 6] yields [1, 2, 3, 4, 4, 5, 6]
-[main] INFO The difference between [] and [1, 3, 5] is []
-[main] INFO The difference between [1, 3, 5] and [] is [1, 3, 5]
-[main] INFO The difference between [1, 2, 3, 4, 4, 5, 6] and [1, 3, 5] is [2, 4, 4, 6]
+[] merged with [1, 3, 5] yields [1, 3, 5]
+[1, 3, 5] merged with [2, 4, 4, 6] yields [1, 2, 3, 4, 4, 5, 6]
+The difference between [] and [1, 3, 5] is []
+The difference between [1, 3, 5] and [] is [1, 3, 5]
+The difference between [1, 2, 3, 4, 4, 5, 6] and [1, 3, 5] is [2, 4, 4, 6]
 ```
 
 ### Sets
@@ -119,12 +119,12 @@ Here is some simple example code using the `Set` class:
 
 It generates the following output:
 ```
-[main] INFO [] and [1, 2, 3, 4] yields []
-[main] INFO [1, 2, 3, 4] and [3, 4, 5, 6] yields [3, 4]
-[main] INFO [1, 2, 3, 4] sans [3, 4, 5, 6] yields [1, 2]
-[main] INFO [] or [1, 2, 3, 4] yields [1, 2, 3, 4]
-[main] INFO [1, 2, 3, 4] or [3, 4, 5, 6] yields [1, 2, 3, 4, 5, 6]
-[main] INFO [1, 2, 3, 4] xor [3, 4, 5, 6] yields [1, 2, 5, 6]
+[] and [1, 2, 3, 4] yields []
+[1, 2, 3, 4] and [3, 4, 5, 6] yields [3, 4]
+[1, 2, 3, 4] sans [3, 4, 5, 6] yields [1, 2]
+[] or [1, 2, 3, 4] yields [1, 2, 3, 4]
+[1, 2, 3, 4] or [3, 4, 5, 6] yields [1, 2, 3, 4, 5, 6]
+[1, 2, 3, 4] xor [3, 4, 5, 6] yields [1, 2, 5, 6]
 ```
 
 ### Lists
@@ -192,16 +192,16 @@ Here is some simple example code using the `List` class:
 
 It generates the following output:
 ```
-[main] INFO A list of the fibonacci numbers: [1, 1, 2, 3, 5, 8, 13, 21]
-[main] INFO The sixth element in [1, 1, 2, 3, 5, 8, 13, 21] is 8
-[main] INFO The elements from [1, 1, 2, 3, 5, 8, 13, 21] in the index range [2..4] are [1, 2, 3]
-[main] INFO The index of the first element in [1, 1, 2, 3, 5, 8, 13, 21] with value 1 is 1
-[main] INFO Appended a new fibonacci number to the list: [1, 1, 2, 3, 5, 8, 13, 21, 34]
-[main] INFO Replaced the last element with 144: [1, 1, 2, 3, 5, 8, 13, 21, 144]
-[main] INFO Inserted zero as the first element in the list: [0, 1, 1, 2, 3, 5, 8, 13, 21, 144]
-[main] INFO Inserted [34, 55, 89] before the tenth element: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144]
-[main] INFO Removed the first element from the list: [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144]
-[main] INFO Removed [34, 55, 89, 144] from the list: [1, 1, 2, 3, 5, 8, 13, 21]
+A list of the fibonacci numbers: [1, 1, 2, 3, 5, 8, 13, 21]
+The sixth element in [1, 1, 2, 3, 5, 8, 13, 21] is 8
+The elements from [1, 1, 2, 3, 5, 8, 13, 21] in the index range [2..4] are [1, 2, 3]
+The index of the first element in [1, 1, 2, 3, 5, 8, 13, 21] with value 1 is 1
+Appended a new fibonacci number to the list: [1, 1, 2, 3, 5, 8, 13, 21, 34]
+Replaced the last element with 144: [1, 1, 2, 3, 5, 8, 13, 21, 144]
+Inserted zero as the first element in the list: [0, 1, 1, 2, 3, 5, 8, 13, 21, 144]
+Inserted [34, 55, 89] before the tenth element: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144]
+Removed the first element from the list: [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144]
+Removed [34, 55, 89, 144] from the list: [1, 1, 2, 3, 5, 8, 13, 21]
 ```
 
 ### Dictionaries
@@ -232,29 +232,29 @@ Here is some simple example code using the `Dictionary` class:
 
 It generates the following output:
 ```
-[main] INFO A dictionary of numbers: [
-    charlie: 3,
-    bravo: 2,
-    delta: 4
-]
-[main] INFO Appended a "alpha-1" key-value pair: [
-    charlie: 3,
-    bravo: 2,
-    delta: 4,
-    alpha: 1
-]
-[main] INFO The list now sorted: [
-    alpha: 1,
-    bravo: 2,
-    charlie: 3,
-    delta: 4
-]
-[main] INFO The value for key "charlie" is: 3
-[main] INFO With the value for key "charlie" removed: [
-    alpha: 1,
-    bravo: 2,
-    delta: 4
-]
+A dictionary of numbers: {
+  "charlie" : 3,
+  "bravo" : 2,
+  "delta" : 4
+}
+Appended a "alpha-1" key-value pair: {
+  "charlie" : 3,
+  "bravo" : 2,
+  "delta" : 4,
+  "alpha" : 1
+}
+The list now sorted: {
+  "alpha" : 1,
+  "bravo" : 2,
+  "charlie" : 3,
+  "delta" : 4
+}
+The value for key "charlie" is: 3
+With the value for key "charlie" removed: {
+  "alpha" : 1,
+  "bravo" : 2,
+  "delta" : 4
+}
 ```
 
 ### Maps
@@ -284,18 +284,18 @@ Here is some simple example code using the `Map` class:
 
 It generates the following output:
 ```
-[main] INFO Start with an empty map of stock prices: []
-[main] INFO Add some closing stock prices: [
-    http://apple.com: 112.4,
-    http://google.com: 526.98,
-    http://amazon.com: 306.64
-]
-[main] INFO Google's closing stock price is 526.98
-[main] INFO The stock prices sorted by company web site: [
-    http://amazon.com: 306.64,
-    http://apple.com: 112.4,
-    http://google.com: 526.98
-]
+Start with an empty map of stock prices: { }
+Add some closing stock prices: {
+  "http://apple.com" : 112.4,
+  "http://google.com" : 526.98,
+  "http://amazon.com" : 306.64
+}
+Google's closing stock price is 526.98
+The stock prices sorted by company web site: {
+  "http://amazon.com" : 306.64,
+  "http://apple.com" : 112.4,
+  "http://google.com" : 526.98
+}
 ```
 
 ### Queues
@@ -420,25 +420,25 @@ Here is some simple example code using the `Stack` class:
 
 It generates the following output:
 ```
-[main] INFO Start with an empty stack: []
-[main] INFO Push a rock on it: [
+Start with an empty stack: []
+Push a rock on it: [
     rock
 ]
-[main] INFO Push paper on it: [
+Push paper on it: [
     rock,
     paper
 ]
-[main] INFO Push scissors on it: [
+Push scissors on it: [
     rock,
     paper,
     scissors
 ]
-[main] INFO Pop scissors from it: [
+Pop scissors from it: [
     rock,
     paper
 ]
-[main] INFO Pop paper from it: [
+Pop paper from it: [
     rock
 ]
-[main] INFO Pop rock from it: []
+Pop rock from it: []
 ```
