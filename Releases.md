@@ -1,3 +1,19 @@
+### Release 3.9 (June 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.9%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-collection-framework/3.9/index.html)
+ * [Issue Tracking](https://github.com/craterdog/java-collection-framework/issues?q=milestone%3A%22June+2015%22)
+
+#### Summary of Changes
+The following summarizes the changes in this release:
+ * Updated pom.xml files to reference the latest (2.12) version of the parent pom files.
+ * Updated the pom.xml file to depend on the latest (3.6) version of the `java-smart-objects` project.
+ * Added a lot of comments to the private methods for `RandomizedTree`.
+ * Added two missing recursive calls in the `RandomizedTree.pushNodeDown()` method.
+ * Added some optimizations to the `RandomizedTree` implementation.
+ * Added unit test to make sure that craterdog primitives are being serialized correctly by the `SmartObjectMapper` class.
+
 ### Release 3.5 (January 2015)
 
 #### Quick Links
