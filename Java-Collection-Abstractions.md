@@ -11,18 +11,18 @@ This abstract class provides default implementations for many of the methods def
  * `int compareTo(Collection<E> collection)`
  * `boolean isEmpty()`
  * `boolean containsElement(E element)`
- * `boolean containsAllElementsIn(java.lang.Iterable<? extends E> collection)`
- * `boolean containsAnyElementsIn(java.lang.Iterable<? extends E> collection)`
+ * `boolean containsAll(java.lang.Iterable<? extends E> collection)`
+ * `boolean containsAny(java.lang.Iterable<? extends E> collection)`
  * `E[] toArray()`
 
 #### `ClosedCollection<E>`
 This abstract class extends the default implementations provided by the `Collection<E>` abstract class by providing additional attributes and methods that are useful for collections that do not allow their structure to be directly manipulated. This abstract class implements the following methods:
- * `Iterator<E> createDefaultIterator()`
- * `int getNumberOfElements()`
- * `int getIndexOfElement(E element)`
- * `E getElementAtIndex(int index)`
- * `Collection<E> getElementsInRange(int firstIndex, int lastIndex)`
- * `void removeAllElements()`
+ * `Iterator<E> createIterator()`
+ * `int getSize()`
+ * `int getIndex(E element)`
+ * `E getElement(int index)`
+ * `Collection<E> getElements(int firstIndex, int lastIndex)`
+ * `void removeAll()`
 
 #### `OpenCollection<E>`
 This abstract class extends the default implementations provided by the `Collection<E>` abstract class by providing additional attributes and methods that are useful for collections that allow their structure to be directly manipulated by implementing the `Dynamic<E>` interface. This abstract class implements the following methods:
@@ -33,14 +33,14 @@ This abstract class extends the default implementations provided by the `Collect
 
 #### `OrderedCollection<E>`
 This abstract class extends the default implementations provided by the `OpenCollection<E>` abstract class by providing additional implementations for many of the methods defined in the `Ordered<E>` interface. Again, concrete subclasses may override some of these methods with implementation specific methods that are optimized for the particular implementation. This abstract class implements the following methods:
- * `Iterator<E> createDefaultIterator()`
- * `int getNumberOfElements()`
- * `int getIndexOfElement(E element)`
- * `E getElementAtIndex(int index)`
- * `Collection<E> getElementsInRange(int firstIndex, int lastIndex)`
+ * `Iterator<E> createIterator()`
+ * `int getSize()`
+ * `int getIndex(E element)`
+ * `E getElement(int index)`
+ * `Collection<E> getElements(int firstIndex, int lastIndex)`
  * `boolean addElement(E element)`
  * `boolean removeElement(E element)`
- * `void removeAllElements()`
+ * `void removeAll()`
  * `java.util.Comparator<? super E> getComparator()`
 
 #### `SortableCollection<E>`
@@ -66,13 +66,13 @@ This abstract class extends the `java.util.Iterator<E>` interface and defines a 
 at start                                                    at end
 ```
 This abstract class defines the following methods which must be implemented by each concrete subclass:
- * `void goToStart()`
- * `void goToIndex(int index)`
- * `void goToEnd()`
- * `boolean hasPreviousElement()`
- * `E getPreviousElement()`
- * `boolean hasNextElement()`
- * `E getNextElement()`
+ * `void toStart()`
+ * `void toIndex(int index)`
+ * `void toEnd()`
+ * `boolean hasPrevious()`
+ * `E getPrevious()`
+ * `boolean hasNext()`
+ * `E getNext()`
 
 #### `Manipulator<E>`
 This abstract class extends the framework provided by the `Iterator<E>` abstract class by providing additional method definitions which must be implemented by each concrete subclass. As with the iterator, the manipulator points at the slots on either side of the elements in the collection:
@@ -83,5 +83,5 @@ at start                                                    at end
 ```
 However, the manipulator defines the following additional methods which can be used to manipulate the elements in the collection:
  * `void insertElement(E element)`
- * `E removeNextElement()`
- * `E removePreviousElement()`
+ * `E removeNext()`
+ * `E removePrevious()`
