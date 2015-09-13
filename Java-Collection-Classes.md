@@ -7,16 +7,16 @@ This concrete class implements an ordered collection that allows duplicate eleme
  * `String toString()`
  * `String toString(String indentation)`
  * `boolean isEmpty()`
- * `int getNumberOfElements()`
+ * `int getSize()`
  * `void toArray(E[] array)`
- * `Iterator<E> createDefaultIterator()`
+ * `Iterator<E> createIterator()`
  * `boolean containsElement(E element)`
- * `boolean containsAllElementsIn(java.lang.Iterable<? extends E> elements)`
- * `boolean containsAnyElementsIn(java.lang.Iterable<? extends E> elements)`
- * `int getIndexOfElement(E element)`
- * `E getElementAtIndex(int index)`
- * `Accessible<E> getElementsInRange(int firstIndex, int lastIndex)`
- * `void removeAllElements()`
+ * `boolean containsAll(java.lang.Iterable<? extends E> elements)`
+ * `boolean containsAny(java.lang.Iterable<? extends E> elements)`
+ * `int getIndex(E element)`
+ * `E getElement(int index)`
+ * `Accessible<E> getElements(int firstIndex, int lastIndex)`
+ * `void removeAll()`
  * `java.util.Comparator<? super E> getComparator()`
 
 It also implements these (static) functions:
@@ -28,16 +28,16 @@ This concrete class implements an ordered collection that does **not** allow dup
  * `String toString()`
  * `String toString(String indentation)`
  * `boolean isEmpty()`
- * `int getNumberOfElements()`
+ * `int getSize()`
  * `void toArray(E[] array)`
- * `Iterator<E> createDefaultIterator()`
+ * `Iterator<E> createIterator()`
  * `boolean containsElement(E element)`
- * `boolean containsAllElementsIn(java.lang.Iterable<? extends E> elements)`
- * `boolean containsAnyElementsIn(java.lang.Iterable<? extends E> elements)`
- * `int getIndexOfElement(E element)`
- * `E getElementAtIndex(int index)`
- * `Accessible<E> getElementsInRange(int firstIndex, int lastIndex)`
- * `void removeAllElements()`
+ * `boolean containsAll(java.lang.Iterable<? extends E> elements)`
+ * `boolean containsAny(java.lang.Iterable<? extends E> elements)`
+ * `int getIndex(E element)`
+ * `E getElement(int index)`
+ * `Accessible<E> getElements(int firstIndex, int lastIndex)`
+ * `void removeAll()`
  * `java.util.Comparator<? super E> getComparator()`
 
 It also implements these (static) functions:
@@ -50,26 +50,26 @@ It also implements these (static) functions:
 This concrete class implements a sortable collection that uses implicit numeric (ordinal) indexes to reference its elements. The elements are maintained in the order that they are placed in the list and can be manually reordered at any time. A list may also be sorted using a sorter and comparator that implement as specific sorting algorithm. The default comparator uses the `java.lang.Comparable<T>.compareTo(T object)` method for the element type. This class implements the following methods:
  * `String toString()`
  * `String toString(String indentation)`
- * `Iterator<E> createDefaultIterator()`
- * `Manipulator<E> createDefaultManipulator()`
+ * `Iterator<E> createIterator()`
+ * `Manipulator<E> createManipulator()`
  * `boolean isEmpty()`
- * `int getNumberOfElements()`
+ * `int getSize()`
  * `void toArray(E[] array)`
  * `boolean containsElement(E element)`
- * `boolean containsAllElementsIn(java.lang.Iterable<? extends E> elements)`
- * `boolean containsAnyElementsIn(java.lang.Iterable<? extends E> elements)`
- * `int getIndexOfElement(E element)`
- * `E getElementAtIndex(int index)`
- * `Accessible<E> getElementsInRange(int firstIndex, int lastIndex)`
- * `int getIndexOfElement(E element)`
- * `E getElementAtIndex(int index)`
- * `Indexed<E> getElementsInRange(int firstIndex, int lastIndex)`
- * `void insertElementBeforeIndex(E element, int index)`
- * `void insertElementsBeforeIndex(java.lang.Iterable<? extends E> elements, int index)`
- * `E replaceElementAtIndex(E element, int index)`
- * `E removeElementAtIndex(int index)`
- * `Indexed<E> removeElementsInRange(int firstIndex, int lastIndex)`
- * `void removeAllElements()`
+ * `boolean containsAll(java.lang.Iterable<? extends E> elements)`
+ * `boolean containsAny(java.lang.Iterable<? extends E> elements)`
+ * `int getIndex(E element)`
+ * `E getElement(int index)`
+ * `Accessible<E> getElements(int firstIndex, int lastIndex)`
+ * `int getIndex(E element)`
+ * `E getElement(int index)`
+ * `Indexed<E> getElements(int firstIndex, int lastIndex)`
+ * `void insertElement(E element, int index)`
+ * `void insertElements(java.lang.Iterable<? extends E> elements, int index)`
+ * `E replaceElement(E element, int index)`
+ * `E removeElement(int index)`
+ * `Indexed<E> removeElements(int firstIndex, int lastIndex)`
+ * `void removeAll()`
  * `void shuffleElements()`
  * `void sortElements()`
  * `void sortElements(java.util.Comparator<? super E> comparator)`
@@ -82,27 +82,27 @@ It also implements these (static) functions:
 This concrete class implements a sortable collection that uses explicit `String` keys to reference its elements. The elements are maintained in the order that they are placed in the dictionary and can be manually reordered at any time. A dictionary may also be sorted using a sorter and comparator that implement as specific sorting algorithm. The default comparator uses the `java.lang.String.compareTo(String object)` method for the element type. This class implements the following methods:
  * `String toString()`
  * `String toString(String indentation)`
- * `Iterator<Association<String, V>> createDefaultIterator()`
- * `Manipulator<Association<String, V>> createDefaultManipulator()`
+ * `Iterator<Association<String, V>> createIterator()`
+ * `Manipulator<Association<String, V>> createManipulator()`
  * `boolean isEmpty()`
- * `int getNumberOfElements()`
+ * `int getSize()`
  * `void toArray(Association<String, V>[] array)`
  * `boolean containsElement(Association<String, V> element)`
- * `boolean containsAllElementsIn(java.lang.Iterable<? extends Association<String, V>> elements)`
- * `boolean containsAnyElementsIn(java.lang.Iterable<? extends Association<String, V>> elements)`
- * `int getIndexOfElement(Association<String, V> element)`
- * `Association<String, V> getElementAtIndex(int index)`
- * `Accessible<Association<String, V>> getElementsInRange(int firstIndex, int lastIndex)`
- * `int getIndexOfElement(Association<String, V> element)`
- * `Association<String, V> getElementAtIndex(int index)`
- * `Indexed<Association<String, V>> getElementsInRange(int firstIndex, int lastIndex)`
- * `V getValueForKey(String key)`
+ * `boolean containsAll(java.lang.Iterable<? extends Association<String, V>> elements)`
+ * `boolean containsAny(java.lang.Iterable<? extends Association<String, V>> elements)`
+ * `int getIndex(Association<String, V> element)`
+ * `Association<String, V> getElement(int index)`
+ * `Accessible<Association<String, V>> getElements(int firstIndex, int lastIndex)`
+ * `int getIndex(Association<String, V> element)`
+ * `Association<String, V> getElement(int index)`
+ * `Indexed<Association<String, V>> getElements(int firstIndex, int lastIndex)`
  * `Accessible<String> getKeys()`
  * `Accessible<String> getValues()`
  * `Accessible<Association<String, V>> getAssociations()`
- * `void associateKeyWithValue(String key, V value)`
- * `V removeValueForKey(String key)`
- * `void removeAllElements()`
+ * `V getValue(String key)`
+ * `void setValue(String key, V value)`
+ * `V removeValue(String key)`
+ * `void removeAll()`
  * `void shuffleElements()`
  * `void sortElements()`
  * `void sortElements(java.util.Comparator<? super Association<String, V>> comparator)`
@@ -116,27 +116,27 @@ It also implements these (static) functions:
 This concrete class implements a sortable collection that uses explicit arbitrary type keys to reference its elements. The elements are maintained in the order that they are placed in the map and can be manually reordered at any time. A map may also be sorted using a sorter and comparator that implement as specific sorting algorithm. The default comparator uses the `java.lang.Comparable<T>.compareTo(T object)` method for the element type. This class implements the following methods:
  * `String toString()`
  * `String toString(String indentation)`
- * `Iterator<Association<K, V>> createDefaultIterator()`
- * `Manipulator<Association<K, V>> createDefaultManipulator()`
+ * `Iterator<Association<K, V>> createIterator()`
+ * `Manipulator<Association<K, V>> createManipulator()`
  * `boolean isEmpty()`
- * `int getNumberOfElements()`
+ * `int getSize()`
  * `void toArray(Association<K, V>[] array)`
  * `boolean containsElement(Association<K, V> element)`
- * `boolean containsAllElementsIn(java.lang.Iterable<? extends Association<K, V>> elements)`
- * `boolean containsAnyElementsIn(java.lang.Iterable<? extends Association<K, V>> elements)`
- * `int getIndexOfElement(Association<K, V> element)`
- * `Association<K, V> getElementAtIndex(int index)`
- * `Accessible<Association<K, V>> getElementsInRange(int firstIndex, int lastIndex)`
- * `int getIndexOfElement(Association<K, V> element)`
- * `Association<K, V> getElementAtIndex(int index)`
- * `Indexed<Association<K, V>> getElementsInRange(int firstIndex, int lastIndex)`
- * `V getValueForKey(K key)`
+ * `boolean containsAll(java.lang.Iterable<? extends Association<K, V>> elements)`
+ * `boolean containsAny(java.lang.Iterable<? extends Association<K, V>> elements)`
+ * `int getIndex(Association<K, V> element)`
+ * `Association<K, V> getElement(int index)`
+ * `Accessible<Association<K, V>> getElements(int firstIndex, int lastIndex)`
+ * `int getIndex(Association<K, V> element)`
+ * `Association<K, V> getElement(int index)`
+ * `Indexed<Association<K, V>> getElements(int firstIndex, int lastIndex)`
  * `Accessible<K> getKeys()`
  * `Accessible<V> getValues()`
  * `Accessible<Association<K, V>> getAssociations()`
- * `void associateKeyWithValue(K key, V value)`
- * `V removeValueForKey(K key)`
- * `void removeAllElements()`
+ * `V getValue(K key)`
+ * `void setValue(K key, V value)`
+ * `V removeValue(K key)`
+ * `void removeAll()`
  * `void shuffleElements()`
  * `void sortElements()`
  * `void sortElements(java.util.Comparator<? super Association<K, V>> comparator)`
@@ -148,13 +148,13 @@ It also implements these (static) functions:
 
 #### `Queue<E>`
 This concrete class implements a closed collection that restricts access to its elements to a _first in first out_ (FIFO) order. It is _thread safe_ so that multiple threads can be putting elements on the queue while other threads are removing elements from the queue. This class implements the following methods:
- * `Iterator<E> createDefaultIterator()`
+ * `Iterator<E> createIterator()`
  * `boolean isEmpty()`
- * `int getNumberOfElements()`
- * `void addElementToTail(E element)`
- * `E getHeadElement()`
- * `E removeElementFromHead()`
- * `void removeAllElements()`
+ * `int getSize()`
+ * `void addElement(E element)`
+ * `E removeElement()`
+ * `E getHead()`
+ * `void removeAll()`
  * `void toArray(E[] array)`
  * `String toString()`
  * `String toString(String indentation)`
@@ -163,11 +163,11 @@ This concrete class implements a closed collection that restricts access to its 
 This concrete class implements a closed collection that restricts access to its elements to a _last in first out_ (LIFO) order. This class implements the following methods:
  * `Iterator<E> createDefaultIterator()`
  * `boolean isEmpty()`
- * `int getNumberOfElements()`
- * `void pushElementOnTop(E element)`
- * `E getTopElement()`
- * `E popElementOffTop()`
- * `void removeAllElements()`
+ * `int getSize()`
+ * `void pushElement(E element)`
+ * `E popElement()`
+ * `E getTop()`
+ * `void removeAll()`
  * `void toArray(E[] array)`
  * `String toString()`
  * `String toString(String indentation)`
