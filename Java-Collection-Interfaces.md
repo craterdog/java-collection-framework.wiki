@@ -75,9 +75,9 @@ This interface is supported by the collections that allow their elements to be a
 
 #### `Associative<K, V>`
 This interface is supported by the collections that allow their elements to be accessed using arbitrary typed indexes. The indexes are the _keys_ in the key-value pairs managed by the collections. This interface defines the following methods:
- * `V getValue(K key)`
  * `Accessible<K> getKeys()`
  * `Accessible<V> getValues()`
  * `Accessible<Association<K, V>> getAssociations()`
+ * `V getValue(K key)`
  * `void setValue(K key, V value)`
  * `V removeValue(K key)`
