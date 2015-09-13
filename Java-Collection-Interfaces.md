@@ -19,7 +19,7 @@ Note, this interface extends the standard `java.lang.Iterable<E>` interface allo
 
 #### `Accessible<E>`
 This interface is supported by the collections that allow _random_ access to its elements. It defines the following methods:
- * `Iterator<E> createDefaultIterator()`
+ * `Iterator<E> createIterator()`
  * `int getSize()`
  * `boolean containsElement(E element)`
  * `boolean containsAll(java.lang.Iterable<? extends E> elements)`
