@@ -20,13 +20,14 @@ Note, this interface extends the standard `java.lang.Iterable<E>` interface allo
 #### `Accessible<E>`
 This interface is supported by the collections that allow _random_ access to its elements. It defines the following methods:
  * `Iterator<E> createDefaultIterator()`
+ * `int getSize()`
  * `boolean containsElement(E element)`
- * `boolean containsAllElementsIn(java.lang.Iterable<? extends E> elements)`
- * `boolean containsAnyElementsIn(java.lang.Iterable<? extends E> elements)`
- * `int getIndexOfElement(E element)`
- * `E getElementAtIndex(int index)`
- * `Accessible<E> getElementsInRange(int firstIndex, int lastIndex)`
- * `void removeAllElements()`
+ * `boolean containsAll(java.lang.Iterable<? extends E> elements)`
+ * `boolean containsAny(java.lang.Iterable<? extends E> elements)`
+ * `int getIndex(E element)`
+ * `E getElement(int index)`
+ * `Accessible<E> getElements(int firstIndex, int lastIndex)`
+ * `void removeAll()`
 
 #### `Dynamic<E>`
 This interface is supported by the collections that allow _dynamic_ updates to its elements. It defines the following methods:
@@ -39,15 +40,15 @@ This interface is supported by the collections that allow _dynamic_ updates to i
 
 #### `FIFO<E>`
 This interface is supported by the collections that allow their elements to be accessed in _first in first out_ (FIFO) order. It defines the following methods:
- * `void addElementToTail(E element)`
- * `E getHeadElement()`
- * `E removeElementFromHead()`
+ * `void addElement(E element)`
+ * `E removeElement()`
+ * `E getHead()`
 
 #### `LIFO<E>`
 This interface is supported by the collections that allow their elements to be accessed in _last in first out_ (LIFO) order. It defines the following methods:
- * `void pushElementOnTop(E element)`
- * `E getTopElement()`
- * `E popElementOffTop()`
+ * `void pushElement(E element)`
+ * `E popElement()`
+ * `E getTop()`
 
 #### `Ordered<E>`
 This interface is supported by the collections that automatically order their elements using a specific comparison mechanism defined by a class that implements the `java.util.Comparator<E>` interface. It defines the following methods:
@@ -55,7 +56,7 @@ This interface is supported by the collections that automatically order their el
 
 #### `Sortable<E>`
 This interface is supported by the collections that allow their elements to be sorted in arbitrary ways. By default, the elements will be in the order in which they were added to the collection. This interface defines the following methods:
- * `Manipulator<E> createDefaultManipulator()`
+ * `Manipulator<E> createManipulator()`
  * `void shuffleElements()`
  * `void sortElements()`
  * `void sortElements(java.util.Comparator<? super E> comparator)`
@@ -63,20 +64,20 @@ This interface is supported by the collections that allow their elements to be s
 
 #### `Indexed<E>`
 This interface is supported by the collections that allow their elements to be accessed using numeric indexes. The indexes are ordinal-based rather than zero-based. This interface defines the following methods:
- * `int getIndexOfElement(E element)`
- * `E getElementAtIndex(int index)`
- * `Indexed<E> getElementsInRange(int firstIndex, int lastIndex)`
- * `void insertElementBeforeIndex(E element, int index)`
- * `void insertElementsBeforeIndex(java.lang.Iterable<? extends E> elements, int index)`
- * `E replaceElementAtIndex(E element, int index)`
- * `E removeElementAtIndex(int index)`
- * `Indexed<E> removeElementsInRange(int firstIndex, int lastIndex)`
+ * `int getIndex(E element)`
+ * `E getElement(int index)`
+ * `Indexed<E> getElements(int firstIndex, int lastIndex)`
+ * `void insertElement(E element, int index)`
+ * `void insertElements(java.lang.Iterable<? extends E> elements, int index)`
+ * `E replaceElement(E element, int index)`
+ * `E removeElement(int index)`
+ * `Indexed<E> removeElements(int firstIndex, int lastIndex)`
 
 #### `Associative<K, V>`
 This interface is supported by the collections that allow their elements to be accessed using arbitrary typed indexes. The indexes are the _keys_ in the key-value pairs managed by the collections. This interface defines the following methods:
- * `V getValueForKey(K key)`
+ * `V getValue(K key)`
  * `Accessible<K> getKeys()`
  * `Accessible<V> getValues()`
  * `Accessible<Association<K, V>> getAssociations()`
- * `void associateKeyWithValue(K key, V value)`
- * `V removeValueForKey(K key)`
+ * `void setValue(K key, V value)`
+ * `V removeValue(K key)`
