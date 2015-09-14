@@ -21,7 +21,7 @@ This concrete class implements an ordered collection that allows duplicate eleme
 
 It also implements these (static) functions:
  * `<E> Bag<E> difference(Bag<E> bag1, Bag<E> bag2)`
- * `<E> Bag<E> merge(Bag<E> bag1, Bag<E> bag2)`
+ * `<E> Bag<E> aggregate(Bag<E> bag1, Bag<E> bag2)`
 
 #### `Set<E>`
 This concrete class implements an ordered collection that does **not** allow duplicate elements. The elements are automatically ordered using a comparator that implements the standard `java.util.Comparator<E>` interface. The default comparator uses the `java.lang.Comparable<T>.compareTo(T object)` method for the element type. This class implements the following methods:
@@ -76,7 +76,7 @@ This concrete class implements a sortable collection that uses implicit numeric 
  * `void sortElements(Sorter<E> sorter, java.util.Comparator<? super E> comparator)`
 
 It also implements these (static) functions:
- * `<E> List<E> concatenate(List<E> list1, List<E> list2)`
+ * `<E> List<E> concatenation(List<E> list1, List<E> list2)`
 
 #### `Dictionary<E>`
 This concrete class implements a sortable collection that uses explicit `String` keys to reference its elements. The elements are maintained in the order that they are placed in the dictionary and can be manually reordered at any time. A dictionary may also be sorted using a sorter and comparator that implement as specific sorting algorithm. The default comparator uses the `java.lang.String.compareTo(String object)` method for the element type. This class implements the following methods:
@@ -109,8 +109,8 @@ This concrete class implements a sortable collection that uses explicit `String`
  * `void sortElements(Sorter<Association<String, V>> sorter, java.util.Comparator<? super Association<String, V>> comparator)`
 
 It also implements these (static) functions:
- * `<V> Dictionary<V> concatenate(Dictionary<V> dictionary1, Dictionary<V> dictionary2)`
- * `<V> Dictionary<V> reduce(Dictionary<V> dictionary, Set<String> keys)`
+ * `<V> Dictionary<V> concatenation(Dictionary<V> dictionary1, Dictionary<V> dictionary2)`
+ * `<V> Dictionary<V> reduction(Dictionary<V> dictionary, Set<String> keys)`
 
 #### `Map<K, V>`
 This concrete class implements a sortable collection that uses explicit arbitrary type keys to reference its elements. The elements are maintained in the order that they are placed in the map and can be manually reordered at any time. A map may also be sorted using a sorter and comparator that implement as specific sorting algorithm. The default comparator uses the `java.lang.Comparable<T>.compareTo(T object)` method for the element type. This class implements the following methods:
@@ -143,8 +143,8 @@ This concrete class implements a sortable collection that uses explicit arbitrar
  * `void sortElements(Sorter<Association<K, V>> sorter, java.util.Comparator<? super Association<K, V>> comparator)`
 
 It also implements these (static) functions:
- * `<K, V> Map<K, V> concatenate(Map<K, V> map1, Map<K, V> map2)`
- * `<K, V> Map<K, V> reduce(Map<K, V> map, Set<K> keys)`
+ * `<K, V> Map<K, V> concatenation(Map<K, V> map1, Map<K, V> map2)`
+ * `<K, V> Map<K, V> reduction(Map<K, V> map, Set<K> keys)`
 
 #### `Queue<E>`
 This concrete class implements a closed collection that restricts access to its elements to a _first in first out_ (FIFO) order. It is _thread safe_ so that multiple threads can be putting elements on the queue while other threads are removing elements from the queue. This class implements the following methods:
@@ -161,7 +161,7 @@ This concrete class implements a closed collection that restricts access to its 
 
 #### `Stack<E>`
 This concrete class implements a closed collection that restricts access to its elements to a _last in first out_ (LIFO) order. This class implements the following methods:
- * `Iterator<E> createDefaultIterator()`
+ * `Iterator<E> createIterator()`
  * `boolean isEmpty()`
  * `int getSize()`
  * `void pushElement(E element)`
