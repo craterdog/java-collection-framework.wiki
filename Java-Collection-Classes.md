@@ -21,7 +21,7 @@ This concrete class implements an ordered collection that allows duplicate eleme
 
 It also implements these (static) functions:
  * `<E> Bag<E> difference(Bag<E> bag1, Bag<E> bag2)`
- * `<E> Bag<E> aggregate(Bag<E> bag1, Bag<E> bag2)`
+ * `<E> Bag<E> aggregation(Bag<E> bag1, Bag<E> bag2)`
 
 #### `Set<E>`
 This concrete class implements an ordered collection that does **not** allow duplicate elements. The elements are automatically ordered using a comparator that implements the standard `java.util.Comparator<E>` interface. The default comparator uses the `java.lang.Comparable<T>.compareTo(T object)` method for the element type. This class implements the following methods:
