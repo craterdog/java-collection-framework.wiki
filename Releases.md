@@ -1,3 +1,14 @@
+### Release 3.10 (September 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.10%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-collection-framework/3.10/index.html)
+
+#### Summary of Changes
+The following summarizes the changes in this release:
+ * Updated the pom.xml file to depend on the latest (3.7) version of the `java-smart-objects` project.
+ * Simplified the verbose method and (static) function names based on feedback from users.  The method names tend to be verb-noun phrases and the function names are nouns.
+
 ### Release 3.9 (June 2015)
 
 #### Quick Links
