@@ -1,3 +1,13 @@
+### Release 3.11 (November 2015)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.11%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-collection-framework/3.11/index.html)
+
+#### Summary of Changes
+The following summarizes the changes in this release:
+ * Updated parent pom dependencies to version 3.17.
+
 ### Release 3.10 (September 2015)
 
 #### Quick Links
