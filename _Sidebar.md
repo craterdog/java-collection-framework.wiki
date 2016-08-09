@@ -9,18 +9,6 @@
    * [Release Notes](https://github.com/craterdog/java-collection-framework/wiki/releases)
    * [Contributing to the Project](https://github.com/craterdog/java-collection-framework/wiki/getting-started#contributing-to-the-project)
 
- * [Interfaces](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces)
-   * [`Composite`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces#composite)
-   * [`Sequential<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces#sequentiale)
-   * [`Accessible<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces#accessiblee)
-   * [`Dynamic<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces#dynamice)
-   * [`FIFO<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces#fifoe)
-   * [`LIFO<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces#lifoe)
-   * [`Ordered<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces#orderede)
-   * [`Sortable<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces#sortablee)
-   * [`Indexed<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces#indexede)
-   * [`Associative<K, V>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-interfaces#associativek-v)
-
  * [Abstractions](https://github.com/craterdog/java-collection-framework/wiki/java-collection-abstractions)
    * [`Collection<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-abstractions#collectione)
    * [`ClosedCollection<E>`](https://github.com/craterdog/java-collection-framework/wiki/java-collection-abstractions#closedcollectione)
