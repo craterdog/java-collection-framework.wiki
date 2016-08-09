@@ -1,3 +1,13 @@
+### Release 3.13 (August 2016)
+
+#### Quick Links
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.13%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-collection-framework/3.13/index.html)
+
+#### Summary of Changes
+The following summarizes the changes in this release:
+ * Removed collection interfaces since they were redundant with the abstract classes and caused confusion.
+
 ### Release 3.12 (November 2015)
 
 #### Quick Links
