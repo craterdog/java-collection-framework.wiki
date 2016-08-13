@@ -1,13 +1,16 @@
-### Release 3.14 (August 2016)
+### Release 3.15 (August 2016)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.14%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-collection-framework/3.14/index.html)
+ * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.15%7Cjar)
+ * [Java Docs](http://craterdog.github.io/java-collection-framework/3.15/index.html)
 
 #### Summary of Changes
 The following summarizes the changes in this release:
+ * Updated the dependency on _java-core-interfaces_ to 3.8.
+ * Updated the dependency on _java-smart-objects_ to 3.14.
  * Removed collection interfaces since they were redundant with the abstract classes and caused confusion.
- * Refactored Bag and Dictionary classes to extend an abstract AssociativeCollection class to eliminate implementation inheritance.
+ * Refactored `Bag` and `Dictionary` classes to extend an abstract `AssociativeCollection` class to eliminate implementation inheritance.
+ * Significant refactoring based on changes to the `java-core-interfaces`.
 
 ### Release 3.12 (November 2015)
 
