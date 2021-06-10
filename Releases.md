@@ -1,8 +1,8 @@
 ### Release 3.15 (August 2016)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.15%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-collection-framework/3.15/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.15%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-collection-framework/3.15/index.html)
 
 #### Summary of Changes
 The following summarizes the changes in this release:
@@ -15,8 +15,8 @@ The following summarizes the changes in this release:
 ### Release 3.12 (November 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.12%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-collection-framework/3.12/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.12%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-collection-framework/3.12/index.html)
 
 #### Summary of Changes
 The following summarizes the changes in this release:
@@ -26,8 +26,8 @@ The following summarizes the changes in this release:
 ### Release 3.10 (September 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.10%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-collection-framework/3.10/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.10%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-collection-framework/3.10/index.html)
 
 #### Summary of Changes
 The following summarizes the changes in this release:
@@ -37,8 +37,8 @@ The following summarizes the changes in this release:
 ### Release 3.9 (June 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.9%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-collection-framework/3.9/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.9%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-collection-framework/3.9/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-collection-framework/issues?q=milestone%3A%22June+2015%22)
 
 #### Summary of Changes
@@ -53,8 +53,8 @@ The following summarizes the changes in this release:
 ### Release 3.5 (January 2015)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.5%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-collection-framework/3.5/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.5%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-collection-framework/3.5/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-collection-framework/issues?q=milestone%3A%22January+2015%22)
 
 #### Summary of Changes
@@ -66,8 +66,8 @@ The following summarizes the changes in this release:
 ### Release 3.4 (December 2014)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.4%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-collection-framework/3.4/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.4%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-collection-framework/3.4/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-collection-framework/issues?q=milestone%3A%22December+2014%22)
 
 #### Summary of Changes
@@ -83,8 +83,8 @@ The interfaces and abstract classes were refactored to provide more consistency 
 ### Release 3.3 (November 2014)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.3%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-collection-framework/3.3/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.3%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-collection-framework/3.3/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-collection-framework/issues?q=milestone%3A%22November+2014%22)
 
 #### Summary of Changes
@@ -99,8 +99,8 @@ The implementations have been optimized for performance and are used to implemen
 ### Release 3.0 (October 2014)
 
 #### Quick Links
- * [Artifacts](http://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.0%7Cjar)
- * [Java Docs](http://craterdog.github.io/java-collection-framework/3.0/index.html)
+ * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.0%7Cjar)
+ * [Java Docs](https://craterdog.github.io/java-collection-framework/3.0/index.html)
 
 #### Summary of Changes
 This is the first stable release of the `java-collections-framework` project.

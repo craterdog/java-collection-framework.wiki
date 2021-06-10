@@ -265,11 +265,11 @@ Here is some simple example code using the `Map` class:
     logger.info("Start with an empty map of stock prices: {}", stocks);
 
     // Add some closing stock prices to it
-    URL apple = new URL("http://apple.com");
+    URL apple = new URL("https://apple.com");
     stocks.setValue(apple, 112.40);
-    URL google = new URL("http://google.com");
+    URL google = new URL("https://google.com");
     stocks.setValue(google, 526.98);
-    URL amazon = new URL("http://amazon.com");
+    URL amazon = new URL("https://amazon.com");
     stocks.setValue(amazon, 306.64);
     logger.info("Add some closing stock prices: {}", stocks);
 
@@ -286,15 +286,15 @@ It generates the following output:
 ```
 Start with an empty map of stock prices: { }
 Add some closing stock prices: {
-  "http://apple.com" : 112.4,
-  "http://google.com" : 526.98,
-  "http://amazon.com" : 306.64
+  "https://apple.com" : 112.4,
+  "https://google.com" : 526.98,
+  "https://amazon.com" : 306.64
 }
 Google's closing stock price is 526.98
 The stock prices sorted by company web site: {
-  "http://amazon.com" : 306.64,
-  "http://apple.com" : 112.4,
-  "http://google.com" : 526.98
+  "https://amazon.com" : 306.64,
+  "https://apple.com" : 112.4,
+  "https://google.com" : 526.98
 }
 ```
 

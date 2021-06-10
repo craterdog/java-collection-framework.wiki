@@ -3,7 +3,7 @@
  * [Getting Started](https://github.com/craterdog/java-collection-framework/wiki/getting-started)
    * [Maven Dependencies](https://github.com/craterdog/java-collection-framework/wiki/getting-started#maven-dependencies)
    * [Choosing a Collection](https://github.com/craterdog/java-collection-framework/wiki/getting-started#choosing-a-collection)
-   * [Java Docs](http://craterdog.github.io/java-collection-framework/latest/index.html)
+   * [Java Docs](https://craterdog.github.io/java-collection-framework/latest/index.html)
    * [Code Examples](https://github.com/craterdog/java-collection-framework/wiki/code-examples)
    * [FAQs](https://github.com/craterdog/java-collection-framework/wiki/frequently-asked-questions)
    * [Release Notes](https://github.com/craterdog/java-collection-framework/wiki/releases)

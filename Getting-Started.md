@@ -24,7 +24,7 @@ self-optimizing and adjust automatically to varying sizes and read/update patter
 
 ### Writing Some Code
 When you are ready to start writing code that takes advantage of the Crater Dog Technologies™ Java Collection Framework here are some additional resources that can help:
- * [Java Docs](http://craterdog.github.io/java-collection-framework/latest/index.html)
+ * [Java Docs](https://craterdog.github.io/java-collection-framework/latest/index.html)
  * [Code Examples](https://github.com/craterdog/java-collection-framework/wiki/code-examples)
  * [FAQs](https://github.com/craterdog/java-collection-framework/wiki/frequently-asked-questions)
 
