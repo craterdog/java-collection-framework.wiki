@@ -1,7 +1,18 @@
+### Release 3.16 (June 2021)
+
+#### Quick Links
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-collection-framework~3.16)
+ * [Java Docs](https://craterdog.github.io/java-collection-framework/3.16/index.html)
+
+#### Summary of Changes
+The following summarizes the changes in this release:
+ * Updated all dependencies to the latest stable versions.
+ * No changes to the API or functionality of the package.
+
 ### Release 3.15 (August 2016)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.15%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-collection-framework~3.15)
  * [Java Docs](https://craterdog.github.io/java-collection-framework/3.15/index.html)
 
 #### Summary of Changes
@@ -15,7 +26,7 @@ The following summarizes the changes in this release:
 ### Release 3.12 (November 2015)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.12%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-collection-framework~3.12)
  * [Java Docs](https://craterdog.github.io/java-collection-framework/3.12/index.html)
 
 #### Summary of Changes
@@ -26,7 +37,7 @@ The following summarizes the changes in this release:
 ### Release 3.10 (September 2015)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.10%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-collection-framework~3.10)
  * [Java Docs](https://craterdog.github.io/java-collection-framework/3.10/index.html)
 
 #### Summary of Changes
@@ -37,7 +48,7 @@ The following summarizes the changes in this release:
 ### Release 3.9 (June 2015)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.9%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-collection-framework~3.9)
  * [Java Docs](https://craterdog.github.io/java-collection-framework/3.9/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-collection-framework/issues?q=milestone%3A%22June+2015%22)
 
@@ -53,7 +64,7 @@ The following summarizes the changes in this release:
 ### Release 3.5 (January 2015)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.5%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-collection-framework~3.5)
  * [Java Docs](https://craterdog.github.io/java-collection-framework/3.5/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-collection-framework/issues?q=milestone%3A%22January+2015%22)
 
@@ -66,7 +77,7 @@ The following summarizes the changes in this release:
 ### Release 3.4 (December 2014)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.4%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-collection-framework~3.4)
  * [Java Docs](https://craterdog.github.io/java-collection-framework/3.4/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-collection-framework/issues?q=milestone%3A%22December+2014%22)
 
@@ -83,7 +94,7 @@ The interfaces and abstract classes were refactored to provide more consistency 
 ### Release 3.3 (November 2014)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.3%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-collection-framework~3.3)
  * [Java Docs](https://craterdog.github.io/java-collection-framework/3.3/index.html)
  * [Issue Tracking](https://github.com/craterdog/java-collection-framework/issues?q=milestone%3A%22November+2014%22)
 
@@ -99,7 +110,7 @@ The implementations have been optimized for performance and are used to implemen
 ### Release 3.0 (October 2014)
 
 #### Quick Links
- * [Artifacts](https://search.maven.org/#artifactdetails%7Ccom.craterdog%7Cjava-collection-framework%7C3.0%7Cjar)
+ * [Artifacts](https://oss.sonatype.org/#nexus-search;gav~com.craterdog~java-collection-framework~3.0)
  * [Java Docs](https://craterdog.github.io/java-collection-framework/3.0/index.html)
 
 #### Summary of Changes
